@@ -12,7 +12,7 @@ target/
 .settings
 .springBeans
 .sts4-cache
-./src/main/resources/firebase-service-account.json
+
 
 ### IntelliJ IDEA ###
 .idea
@@ -32,3 +32,4 @@ build/
 
 ### VS Code ###
 .vscode/
+src/main/resources/firebase-service-account.json
