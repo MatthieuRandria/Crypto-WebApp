@@ -1,0 +1,151 @@
+* {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Card Styles */
+.card {
+    background: rgba(26, 31, 46, 0.7);
+    backdrop-filter: blur(10px);
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 1.5rem;
+    box-shadow: 0 4px 24px -1px rgba(0, 0, 0, 0.2);
+    margin-bottom: 2rem;
+}
+
+/* Form Styles */
+.content-form {
+    margin-bottom: 1.5rem;
+}
+
+.content-form label {
+    display: block;
+    color: #F89E30;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+}
+
+.content-form select,
+.content-form input[type="datetime-local"] {
+    width: 100%;
+    padding: 0.75rem;
+    background: rgba(42, 47, 62, 0.8);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    color: #FFFFFF;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+
+.content-form input[type="checkbox"] {
+    margin-right: 0.5rem;
+    margin-left: 1rem;
+}
+
+.content-form input[type="checkbox"]:first-of-type {
+    margin-left: 0;
+}
+
+button[type="submit"] {
+    background: #F89E30;
+    color: #1a1f2e;
+    border: none;
+    padding: 0.75rem 2rem;
+    border-radius: 8px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+button[type="submit"]:hover {
+    background: #e08c2b;
+}
+
+/* Table Styles */
+.card_table {
+    background: rgba(26, 31, 46, 0.7);
+    backdrop-filter: blur(10px);
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 1.5rem;
+    box-shadow: 0 4px 24px -1px rgba(0, 0, 0, 0.2);
+}
+
+.table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+.table thead th {
+    background: rgba(42, 47, 62, 0.8);
+    color: #F89E30;
+    font-weight: 500;
+    text-align: left;
+    padding: 1rem;
+    font-size: 0.9rem;
+    border-bottom: 2px solid rgba(248, 158, 48, 0.2);
+}
+
+.table thead th:first-child {
+    border-top-left-radius: 8px;
+}
+
+.table thead th:last-child {
+    border-top-right-radius: 8px;
+}
+
+.table tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+.table tbody tr:hover {
+    background: rgba(42, 47, 62, 0.5);
+}
+
+.table tbody td {
+    padding: 1rem;
+    color: #FFFFFF;
+    border-bottom: 1px solid rgba(42, 47, 62, 0.8);
+}
+
+/* Responsive Styles */
+@media (max-width: 800px) {
+    main {
+        padding: 1rem;
+    }
+
+    .container {
+        margin-bottom: 1rem;
+    }
+
+    .card,
+    .card_table {
+        padding: 1rem;
+        border-radius: 8px;
+    }
+
+    .content-form {
+        margin-bottom: 1rem;
+    }
+
+    .table thead th,
+    .table tbody td {
+        padding: 0.75rem;
+        font-size: 0.85rem;
+    }
+
+    .content-form select,
+    .content-form input[type="datetime-local"] {
+        padding: 0.5rem;
+    }
+
+    button[type="submit"] {
+        width: 100%;
+        padding: 0.75rem;
+    }
+}

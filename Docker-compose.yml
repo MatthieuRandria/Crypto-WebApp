@@ -1,0 +1,41 @@
+services:
+  cryp-postgres:
+    image: postgres:15
+    container_name: cryp-postgres-container
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: crypto
+    ports:
+      - "5436:5432"
+    volumes:
+      - cryp_postgres_data:/var/lib/postgresql/data
+      - ./Table.sql:/docker-entrypoint-initdb.d/Table.sql
+    networks:
+      - pouvaka_network
+
+  spring:
+    image: openjdk:17-jdk-slim
+    container_name: spring-container
+    volumes:
+      - .:/spring-boot
+    depends_on:
+      - cryp-postgres
+    ports:
+      - "8080:8080"
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://cryp-postgres:5432/crypto
+      SPRING_DATASOURCE_USERNAME: postgres
+      SPRING_DATASOURCE_PASSWORD: postgres
+      SPRING_PROFILES_ACTIVE: dev
+    working_dir: /spring-boot
+    command: [ "sh", "-c", "./mvnw spring-boot:run" ]
+    networks:
+      - pouvaka_network
+
+networks:
+  pouvaka_network:
+    external: true
+
+volumes:
+  cryp_postgres_data:

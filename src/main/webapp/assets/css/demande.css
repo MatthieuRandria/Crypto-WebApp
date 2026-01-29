@@ -1,0 +1,224 @@
+* {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.container-2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 2em;
+}
+
+.card {
+    background-color: #1e293b;
+    border-radius: 0.75rem;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    margin-bottom: 1rem;
+    overflow: hidden;
+
+    width: 100%;
+}
+
+.card-body {
+    padding: 1.5rem;
+}
+
+.card-body h2 {
+    font-family: 'Source Sans Pro', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.content-form {
+    margin-bottom: 1rem;
+    display: block;
+    text-align: center;
+}
+
+.content-form label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-size: 0.875rem;
+    color: #94a3b8;
+}
+
+.content-form input {
+    width: 100%;
+    padding: 0.75rem;
+    border-radius: 0.5rem;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    background-color: #0f172a;
+    color: #fff;
+    font-size: 1rem;
+    transition: border-color 0.2s ease;
+}
+
+.content-form input:focus {
+    outline: none;
+    border-color: #F89E30;
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
+}
+
+.content-form input[readonly] {
+    background-color: #1e293b;
+    cursor: not-allowed;
+}
+
+button[type="submit"] {
+    width: 100%;
+    padding: 0.75rem;
+    border-radius: 0.5rem;
+    border: none;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+form[action*="depot"] button {
+    background-color: #10b981;
+    color: white;
+}
+
+form[action*="depot"] button:hover {
+    background-color: #059669;
+}
+
+form[action*="retrait"] button {
+    background-color: #ef4444;
+    color: white;
+}
+
+form[action*="retrait"] button:hover {
+    background-color: #dc2626;
+}
+
+.title {
+    margin-top: -1rem;
+    margin-bottom: 2.5rem;
+}
+
+.title h2 {
+    color: #FFFFFF;
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 3rem;
+    background: linear-gradient(135deg, #F89E30, #FF6B6B);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 2px 10px rgba(248, 158, 48, 0.2);
+
+}
+
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+}
+
+.fond{
+    background: rgba(26, 31, 46, 0.7);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 2rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.fond {
+    border: 1px solid rgba(124, 252, 0, 0.1);
+    box-shadow: 0 8px 32px rgba(124, 252, 0, 0.1);
+}
+
+.fond:hover {
+    transform: translateY(-5px);
+}
+
+.fond:hover {
+    box-shadow: 0 12px 40px rgba(124, 252, 0, 0.15);
+}
+
+.fond::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+}
+
+.fond::before {
+    background: linear-gradient(90deg, transparent, rgba(124, 252, 0, 0.3), transparent);
+}
+
+.fond label{
+    display: block;
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.fond p {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin: 0;
+    font-family: 'Monaco', monospace;
+}
+
+.fond p {
+    color: #90EE90;
+    text-shadow: 0 0 20px rgba(124, 252, 0, 0.2);
+}
+
+
+@media (max-width: 768px) {
+    .dashboard {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .title h2 {
+        font-size: 1.5rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .fond{
+        padding: 1.5rem;
+    }
+
+    .fond p{
+        font-size: 2rem;
+    }
+}
+
+@keyframes gradientShift {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+@media (min-width: 768px) {
+    .container {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .title {
+        grid-column: 1 / -1;
+    }
+
+    .card {
+        margin-bottom: 0;
+    }
+}

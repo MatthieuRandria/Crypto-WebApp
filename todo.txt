@@ -1,0 +1,58 @@
+Pages
+	Inscription et connexion
+	Gestion de portefeuille de cryptomonnaie
+		exemple: 1 user a:
+				bitcoin , quantite:10
+				Ethereum, quantite:5
+	Gestion de fond (avec validation email)
+		depot
+			deposer de l'argent dans son compte
+		retrait
+			prendre l'argent dans son compte
+		achat d'un cryptomonnaie
+			fond --
+		vente d'un cryptomonnaie
+			fond++
+	Les cours(mis a jour tous les 10 secondes)
+		le cours des cryptomonnaies tous les 10 secondes
+	Evolution graphique d'un cryptomonnaie
+		choix d'un cryptomonnaie => graphe
+	Achat et vente de cryptomonnaie
+		achat et vente entre utilisateurs 
+	Liste des achats et ventes de tous les utilisateurs
+Module
+	Generer aleatoirement le cours des cryptomonnaies tous les 10s
+
+
+ALEA
+Pages
+	analyse
+		zone de liste "type_analyse"
+			1er quartile
+			max
+			min 
+			moyenne 
+			ecart_type
+		case a cocher "crypto"
+			tous
+			crypto1
+		Date et heure min, max
+
+	modifier les valeurs en % du commission d'achat et de comission de vente
+	
+	analyse des commissions
+		zone de liste "type_analyse"
+			somme
+			moyenne 
+		case a cocher "crypto"
+			tous
+			crypto1
+		Date et heure min, max
+
+	Tableau filtre 
+		user, total achat, total vente, valeur portefeuille
+
+Donnees sur les 3 derniers jours
+	achats et ventes
+	au moins 10 users 
+Login pour les utilisateurs
